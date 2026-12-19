@@ -1,0 +1,1 @@
+savedcmd_/home/lucas/Desktop/ADS1115_I2C_Driver/Module.symvers :=  scripts/mod/modpost -M -m -a      -o /home/lucas/Desktop/ADS1115_I2C_Driver/Module.symvers -T /home/lucas/Desktop/ADS1115_I2C_Driver/modules.order -i Module.symvers -e 
